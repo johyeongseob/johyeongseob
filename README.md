@@ -1,20 +1,6 @@
-<div align="center">
-
-# Welcome! 👋 I'm Hyeongseob Jo
-
-### AI Agent Engineer from South Korea
-
-</div>
-
-- 💼 **Now** — Generative AI & AI agent systems
-
-- ✨ **Passions** — Agentic AI · Computer Vision · Multimodal Learning · Physical AI · Industrial AI
-
-- 🌱 **Mission** — Exploring how AI research can become useful real-world applications
-
+- 💼 **Now** — AI Agent Engineer, building generative AI & AI agent systems
+- ✨ **Passions** — Physical AI · Agentic AI · Industrial Vision AI
 - 📄 **Resume** — [resume.pdf](https://github.com/johyeongseob/resume/blob/master/resume.pdf)
-
-- 🌐 **Website** — [johyeongseob.github.io](https://johyeongseob.github.io)
 
 ---
 
