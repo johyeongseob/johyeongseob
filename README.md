@@ -1,10 +1,12 @@
-## Hi there. I'm Hyeongseob Jo.
+## Hi there, I'm Hyeongseob Jo.
+
+### 🙋 About Me
 
 - 💼 **Now** — AI Agent Engineer, building generative AI & AI agent systems
 - ✨ **Passions** — Physical AI · Agentic AI · Industrial Vision AI
 - 📄 **Resume** — [resume.pdf](https://github.com/johyeongseob/resume/blob/master/resume.pdf)
 
----
+### 🧰 Tech Stack
 
 - 💻&nbsp;&nbsp; <a href="https://www.python.org/" title="Python"><img src="assets/badges/python.svg" height="28" align="absmiddle" alt="Python" /></a>
   <a href="https://www.swift.org/" title="Swift"><img src="assets/badges/swift.svg" height="28" align="absmiddle" alt="Swift" /></a>
