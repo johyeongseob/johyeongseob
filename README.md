@@ -2,7 +2,7 @@
 
 ### 🙋 About Me
 
-- 💼 **Now** — AI Agent Engineer, building generative AI & AI agent systems
+- 💼 **Currently** — AI Agent Engineer, building generative AI & AI agent systems
 - ✨ **Passions** — Physical AI · Agentic AI · Industrial Vision AI
 - 📄 **Resume** — [resume.pdf](https://github.com/johyeongseob/resume/blob/master/resume.pdf)
 
