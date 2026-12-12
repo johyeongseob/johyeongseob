@@ -4,6 +4,8 @@
 
 - 💼 **Currently** — AI Agent Engineer, building generative AI & AI agent systems
 - ✨ **Passions** — Physical AI · Agentic AI · Industrial Vision AI
+- 🌐 **Website** — [johyeongseob.com](https://johyeongseob.com)
+- 📫 **Email** — [me@johyeongseob.com](mailto:me@johyeongseob.com)
 - 📄 **Resume** — [resume.pdf](https://github.com/johyeongseob/resume/blob/master/resume.pdf)
 
 ### 🧰 Tech Stack
