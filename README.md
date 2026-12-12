@@ -4,7 +4,6 @@
 
 - 💼 **Currently** — AI Agent Engineer, building generative AI & AI agent systems
 - ✨ **Passions** — Physical AI · Agentic AI · Industrial Vision AI
-- 🌐 **Website** — [johyeongseob.com](https://johyeongseob.com)
 - 📄 **Resume** — [resume.pdf](https://github.com/johyeongseob/resume/blob/master/resume.pdf)
 
 ### 🧰 Tech Stack
@@ -22,3 +21,10 @@
   <a href="https://www.kernel.org/" title="Linux"><img src="assets/badges/linux.svg" height="28" align="absmiddle" alt="Linux" /></a>
 - 🛢️&nbsp;&nbsp; <a href="https://www.postgresql.org/" title="PostgreSQL"><img src="assets/badges/postgresql.svg" height="28" align="absmiddle" alt="PostgreSQL" /></a>
   <a href="https://qdrant.tech/" title="Qdrant"><img src="assets/badges/qdrant.svg" height="28" align="absmiddle" alt="Qdrant" /></a>
+
+### 🔗 Links
+
+- 🔗&nbsp;&nbsp; <a href="https://johyeongseob.com" title="Website"><img src="assets/badges/website.svg" height="28" align="absmiddle" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/hyeongseob-jo-909952415/" title="LinkedIn"><img src="assets/badges/linkedin.svg" height="28" align="absmiddle" alt="LinkedIn" /></a>
+  <a href="https://huggingface.co/johyeongseob" title="Hugging Face"><img src="assets/badges/huggingface.svg" height="28" align="absmiddle" alt="Hugging Face" /></a>
+  <a href="https://johyeongseob.tistory.com" title="Tistory"><img src="assets/badges/tistory.svg" height="28" align="absmiddle" alt="Tistory" /></a>
